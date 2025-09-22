@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>
+      Frontend Mentor | Fylo landing page with dark theme and features grid
+    </title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        background-color: black;
+        display: flex;
+
+        justify-content: center;
+        align-items: center;
+      }
+      .container {
+        background-color: hsl(219, 30%, 18%);
+        width: 900px;
+        display: flex;
+        height: 2000px;
+        flex-direction: column;
+        text-align: center;
+        font-size: 14px;
+        margin-top: 80px;
+        color: white;
+      }
+      .top {
+        width: 900px;
+        height: 80px;
+        position: absolute;
+        top: 10px;
+      }
+      .illustration {
+        width: 430px;
+        height: 330px;
+
+        margin-left: 250px;
+      }
+      button {
+        background-color: aqua;
+        color: white;
+        width: 160px;
+        height: 40px;
+        font-size: 13px;
+        border: none;
+        border-radius: 50px;
+        margin-left: 330px;
+      }
+      .first {
+        margin-top: 40px;
+        margin-right: 240px;
+      }
+      .first img {
+        margin-right: 160px;
+      }
+      .first h4 {
+        margin-right: 150px;
+      }
+      .first p {
+        margin-right: 150px;
+        font-size: 11px;
+      }
+
+      .second {
+        margin-left: 440px;
+        margin-top: -170px;
+      }
+      .second img {
+        margin-right: 160px;
+      }
+      .second h4 {
+        margin-right: 150px;
+      }
+      .second p {
+        margin-right: 150px;
+        font-size: 11px;
+      }
+
+      .third {
+        margin-top: 40px;
+        margin-right: 240px;
+      }
+      .third img {
+        margin-right: 160px;
+      }
+      .third h4 {
+        margin-right: 150px;
+      }
+      .third p {
+        margin-right: 150px;
+        font-size: 11px;
+      }
+
+      .fourth {
+        margin-left: 440px;
+        margin-top: -170px;
+      }
+      .fourth img {
+        margin-right: 160px;
+      }
+      .fourth h4 {
+        margin-right: 150px;
+      }
+      .fourth p {
+        margin-right: 150px;
+        font-size: 11px;
+      }
+      .product {
+        margin-top: 60px;
+      }
+      .product img {
+        display: flex;
+        flex-direction: row;
+        margin-left: 50px;
+      }
+      .product h2 {
+        font-size: 25px;
+        text-align: start;
+        margin-left: 450px;
+        margin-top: -210px;
+      }
+      .product p {
+        margin-left: 450px;
+        font-size: 12px;
+        text-align: start;
+      }
+      .quote {
+        width: 50px;
+        height: 50px;
+        margin-left: 30px;
+        margin-top: 100px;
+      }
+      .card1 {
+        background-color: hsl(216, 28%, 19%);
+        border-radius: 10px;
+        width: 240px;
+        color: white;
+        padding: 10px;
+        margin-left: 60px;
+        margin-top: -20px;
+      }
+      .card1 p {
+        text-align: start;
+        font-size: 12px;
+      }
+      .card1 img {
+        border-radius: 50px;
+        margin-top: 10px;
+        margin-left: -200px;
+      }
+      .card1 h5 {
+        display: flex;
+        margin-top: -30px;
+        margin-left: 50px;
+      }
+      .card1 span {
+        display: flex;
+        font-size: 10px;
+        margin-top: -20px;
+        margin-left: 50px;
+      }
+      .card2 {
+        background-color: hsl(216, 28%, 19%);
+        border-radius: 10px;
+        width: 240px;
+        color: white;
+        padding: 10px;
+        margin-left: 330px;
+        margin-top: -141px;
+      }
+      .card2 p {
+        text-align: start;
+        font-size: 12px;
+      }
+      .card2 img {
+        border-radius: 50px;
+        margin-top: 10px;
+        margin-left: -200px;
+      }
+      .card2 h5 {
+        display: flex;
+        margin-top: -30px;
+        margin-left: 50px;
+      }
+      .card2 span {
+        display: flex;
+        font-size: 10px;
+        margin-top: -20px;
+        margin-left: 50px;
+      }
+      .card3 {
+        background-color: hsl(216, 28%, 19%);
+        border-radius: 10px;
+        width: 240px;
+        color: white;
+        padding: 10px;
+        margin-left: 600px;
+        margin-top: -141px;
+      }
+      .card3 p {
+        text-align: start;
+        font-size: 12px;
+      }
+      .card3 img {
+        border-radius: 50px;
+        margin-top: 10px;
+        margin-left: -200px;
+      }
+      .card3 h5 {
+        display: flex;
+        margin-top: -30px;
+        margin-left: 50px;
+      }
+      .card3 span {
+        display: flex;
+        font-size: 10px;
+        margin-top: -20px;
+        margin-left: 50px;
+      }
+      .bio {
+        margin-top: 250px;
+      }
+      .profile {
+        position: absolute;
+        width: 600px;
+        height: 200px;
+        top: 1700px;
+        left: 440px;
+      }
+    </style>
+  </head>
+  <body>
+    <div><img class="top" src="images/top.jpg" /></div>
+    <div class="container">
+      <img class="illustration" src="images/illustration-intro.png" />
+      <h2>
+        All your files in one secure location,<br />
+        accessible anywhere.
+      </h2>
+      <p>
+        Fylo stores all your most important files in one secure location.
+        <br />Access them wherever you need, share and collaborate with <br />
+        friends family, and co-workers.
+      </p>
+      <button>Get started</button>
+
+      <div class="first">
+        <img
+          class="access"
+          src="images/icon-access-anywhere.svg"
+          width="60px"
+          height="60px"
+        />
+        <h4>Access your files, anywhere</h4>
+        <p>
+          The ability to use a smartphone, tablet, or computer <br />to access
+          your account means your files follow you <br />everywhere.
+        </p>
+      </div>
+
+      <div class="second">
+        <img
+          class="collab"
+          src="images/icon-security.svg"
+          width="60px"
+          height="60px"
+        />
+        <h4>Security you can trust</h4>
+        <p>
+          2-factor authentication and user-controlled encryption are <br />
+          just a couple of the security features we allow to help <br />secure
+          your files.
+        </p>
+      </div>
+
+      <div class="third">
+        <img src="images/icon-collaboration.svg" width="60px" height="60px" />
+        <h4>Real-time collaboration</h4>
+        <p>
+          Securely share files and folders with friends, family and
+          <br />colleagues for live collaboration. No email attachments <br />
+          required.
+        </p>
+      </div>
+
+      <div class="fourth">
+        <img src="images/icon-any-file.svg" width="60px" height="60px" />
+        <h4>Store any type of file</h4>
+        <p>
+          Whether you're sharing holidays photos or work <br />documents, Fylo
+          has you covered allowing for all file <br />
+          types to be securely stored and shared.
+        </p>
+      </div>
+      <div class="product">
+        <img
+          src="images/illustration-stay-productive.png"
+          width="370px"
+          height="270px"
+        />
+        <h2>
+          Stay productive,<br />
+          wherever you are
+        </h2>
+        <p>
+          Never let location be an issue when accessing your files. Fylo has you
+          <br />
+          covered for all of your file storage needs.<br />
+          <br />
+          Securely share files and folders with friends, family and colleagues
+          for live <br />
+          collaboration. No email attachments required.<br />
+          <br />
+          <u> See how Fylo works </u>
+        </p>
+      </div>
+      <img class="quote" src="images/bg-quotes.png" />
+      <div class="card1">
+        <p>
+          Fylo has improved our team productivity by <br />
+          an order of magnitude. Since making <br />
+          the switch our team has become a well-oiled <br />
+          collaboration machine.
+        </p>
+        <img src="images/profile-1.jpg" width="30px" height="30px" />
+        <h5>Satish Patel</h5>
+        <span>Founder & CEO, Huddle</span>
+      </div>
+      <div class="card2">
+        <p>
+          Fylo has improved our team productivity by <br />
+          an order of magnitude. Since making <br />
+          the switch our team has become a well-oiled <br />
+          collaboration machine.
+        </p>
+        <img src="images/profile-2.jpg" width="30px" height="30px" />
+        <h5>Bruce McKenzie</h5>
+        <span>Founder & CEO, Huddle</span>
+      </div>
+      <div class="card3">
+        <p>
+          Fylo has improved our team productivity by <br />
+          an order of magnitude. Since making <br />
+          the switch our team has become a well-oiled <br />
+          collaboration machine.
+        </p>
+        <img src="images/profile-3.jpg" width="30px" height="30px" />
+        <h5>Iva Boyd</h5>
+        <span>Founder & CEO, Huddle</span>
+      </div>
+      <img class="bio" src="images/asd.jpg" height="300px" />
+      <img class="profile" src="images/main.jpg" />
+    </div>
+  </body>
+</html>
